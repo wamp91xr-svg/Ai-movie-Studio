@@ -41,14 +41,14 @@
     }
   ],
   "screenshots": [
-    {
-      "src": "./screenhot-mobile.png",
-      "sizes": "936x1248",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "AI Movie Studio mobile preview"
-    }
-  ]
+  {
+    "src": "./screenhot-mobile.png",
+    "sizes": "1213x1296",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "AI Movie Studio mobile screenshot"
+  }
+]
 }
 
 
