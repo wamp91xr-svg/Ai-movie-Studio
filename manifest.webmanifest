@@ -12,7 +12,7 @@
   "categories": ["entertainment", "video", "productivity"],
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "/Ai-movie-Studio/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
