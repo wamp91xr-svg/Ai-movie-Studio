@@ -1,27 +1,38 @@
+
 {
-  "id": "/",
-  "name": "AI Movie Studio — 10 Episode Series Generator",
+  "id": "./",
+  "name": "AI Movie Studio",
   "short_name": "AI Movie Studio",
-  "description": "Create original AI-assisted movie series with exactly 10 connected episodes, consistent characters, scripts, cinematic scene prompts, and a complete series finale.",
-  "start_url": "/Ai-movie-Studio/",
-"scope": "/Ai-movie-Studio/",
+  "description": "Create original AI movie series with exactly 10 connected episodes, consistent characters, cinematic scripts, scene prompts and a complete ending.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
+  "orientation": "portrait",
   "background_color": "#10111a",
   "theme_color": "#10111a",
-  "categories": ["entertainment", "video", "productivity"],
+  "categories": [
+    "entertainment",
+    "video"
+  ],
   "icons": [
-  {
-    "src": "./icon-192.png",
-    "sizes": "192x192",
-    "type": "image/png",
-    "purpose": "any"
-  },
-  {
-    "src": "./icon-512.png",
-    "sizes": "512x512",
-    "type": "image/png",
-    "purpose": "any maskable"
-  }
-]
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }
+
