@@ -3,7 +3,7 @@
   "id": "/Ai-movie-Studio/",
   "name": "AI Movie Studio",
   "short_name": "AI Movie Studio",
-  "description": "AI Movie Studio is an AI-powered movie creation application that creates original movie series with exactly 10 connected episodes, consistent characters, complete storylines, scripts, dialogue, narration, cinematic scenes, and video generation prompts.",
+  "description": "AI Movie Studio creates original movie series with exactly 10 connected episodes, consistent characters, scripts, dialogue, cinematic scenes, narration, and video prompts.",
   "start_url": "/Ai-movie-Studio/",
   "scope": "/Ai-movie-Studio/",
   "display": "standalone",
@@ -20,20 +20,36 @@
     "productivity"
   ],
   "lang": "en",
-  
-"icons": [
-  {
-    "src": "./icon-192.png",
-    "type": "image/png",
-    "sizes": "192x192",
-    "purpose": "any"
-  },
-  {
-    "src": "./icon-512.png",
-    "type": "image/png",
-    "sizes": "512x512",
-    "purpose": "any"
-  }
-]
+  "icons": [
+    {
+      "src": "./icon-192-1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512-1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512-1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenhot-mobile.png",
+      "sizes": "936x1248",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "AI Movie Studio mobile preview"
+    }
+  ]
+}
+
 
 
