@@ -3,17 +3,16 @@
   "id": "/Ai-movie-Studio/",
   "name": "AI Movie Studio",
   "short_name": "AI Movie Studio",
-  "description": "AI Movie Studio creates original movie series with exactly 10 connected episodes, consistent characters, scripts, dialogue, cinematic scenes, narration, and video prompts.",
+  "description": "AI Movie Studio is an AI-powered movie creation application that helps users create original movie series with exactly 10 connected episodes, consistent characters, complete storylines, scripts, dialogue, cinematic scenes, narration, and video generation prompts.",
   "start_url": "/Ai-movie-Studio/",
   "scope": "/Ai-movie-Studio/",
   "display": "standalone",
   "display_override": [
     "standalone",
-    "minimal-ui",
-    "prefer_related_applications": false,
-  "related_applications": [],
-    
+    "minimal-ui"
   ],
+  "prefer_related_applications": false,
+  "related_applications": [],
   "orientation": "portrait",
   "background_color": "#10111a",
   "theme_color": "#10111a",
@@ -25,33 +24,33 @@
   "lang": "en",
   "icons": [
     {
-      "src": "./icon-192-1.png",
+      "src": "/Ai-movie-Studio/icon-192-1.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512-1.png",
+      "src": "/Ai-movie-Studio/icon-512-1.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512-1.png",
+      "src": "/Ai-movie-Studio/icon-512-1.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     }
   ],
   "screenshots": [
-  {
-    "src": "./screenhot-mobile.png",
-    "sizes": "1213x1296",
-    "type": "image/png",
-    "form_factor": "narrow",
-    "label": "AI Movie Studio mobile screenshot"
-  }
-]
+    {
+      "src": "/Ai-movie-Studio/screenhot-mobile.png",
+      "sizes": "1213x1296",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "AI Movie Studio mobile screenshot"
+    }
+  ]
 }
 
 
