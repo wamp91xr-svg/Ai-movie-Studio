@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10111a"><title>AI Movie Studio — 10 Episode Series</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark">▶</span><div><b>AI MOVIE STUDIO</b><small>CREATE A COMPLETE 10-EPISODE SERIES</small></div></div><span class="pill">10 EPISODES · FINAL ENDING</span></header>
+<main>
+<section class="hero"><p class="eyebrow">YOUR STORY. TEN EPISODES. ONE COMPLETE ENDING.</p><h1>Build your next<br><em>movie universe.</em></h1><p class="sub">Generate an original series, episode scripts, scene-by-scene visual prompts, dialogue and sound direction.</p></section>
+<section class="panel form-panel"><div class="section-head"><div><span class="step">01 / SERIES SETUP</span><h2>What movie do you want to make?</h2></div><span class="count">EXACTLY 10 EPISODES</span></div>
+<form id="movieForm">
+<label>Movie or series title <input id="title" maxlength="100" placeholder="e.g. The Last Signal"></label>
+<div class="two"><label>Genre<select id="genre"><option>Action and adventure</option><option>Horror and thriller</option><option>Romance and drama</option><option>Fantasy and science fiction</option><option>Mystery and crime</option><option>Comedy</option><option>Family animation</option></select></label><label>Approx. episode length<select id="minutes"><option value="1">1 minute</option><option value="3" selected>3 minutes</option><option value="5">5 minutes</option><option value="10">10 minutes</option></select></label></div>
+<label>Story idea <textarea id="idea" rows="4" required placeholder="Describe the main character, setting, problem, or just your basic idea..."></textarea></label>
+<label>Target audience<select id="audience"><option>General audience</option><option>Family and teens</option><option>Adults</option><option>Children</option></select></label>
+<button id="generate" type="submit"><span>✦</span> Generate my 10-episode movie <span>→</span></button>
+<p class="hint">AI generation uses your own API account. Your API key stays on the server, not in this webpage.</p>
+</form></section>
+<section id="results" class="results hidden"><div class="section-head"><div><span class="step">02 / YOUR GENERATED SERIES</span><h2 id="seriesTitle">Your series</h2><p id="logline" class="sub"></p></div><button id="download" class="secondary">↓ Download all episodes</button></div><div id="characters" class="characters"></div><div id="episodes" class="episodes"></div></section>
+<div id="status" class="status" role="status"></div>
+</main><footer>AI Movie Studio · Scripts and visual prompts only. Use a separate AI video service to render actual movie footage.</footer>
+<script src="/app.js"></script>
+</body></html>
