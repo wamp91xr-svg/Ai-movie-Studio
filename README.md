@@ -1,6 +1,10 @@
 # AI Movie Studio — 10 Episode Series Generator
 
-A small full-stack web app that uses the OpenAI API to create one original movie series with **exactly 10 connected episodes**. Episode 10 is instructed to resolve the main conflict and finish the story without teasing an Episode 11.
+## Description
+
+AI Movie Studio is a mobile-friendly, installable progressive web app (PWA) for planning original episodic movies. It uses the OpenAI API to create one original movie series with **exactly 10 connected episodes**. Episode 10 is instructed to resolve the main conflict and finish the story without teasing an Episode 11.
+
+The app includes a web app manifest, app icon, install metadata, and a lightweight service worker for caching the app shell.
 
 ## What it creates
 
@@ -64,3 +68,8 @@ Never put your API key in `public/`, browser JavaScript, or a public GitHub comm
 - API usage may cost money. Check your API provider's current pricing and usage limits.
 - Generated output is AI-written; review it before publishing.
 - This starter app does not save a permanent library of series. Download the JSON after generation to keep a copy.
+
+
+## Install as an app
+
+After deploying the app over HTTPS, open its URL in a supported browser and choose **Install app** or **Add to Home Screen**. The manifest supplies the app name, description, theme, display mode, and icon.

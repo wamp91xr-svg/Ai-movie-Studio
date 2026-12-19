@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "AI Movie Studio — 10 Episode Series Generator",
+  "short_name": "AI Movie Studio",
+  "description": "Create original AI-assisted movie series with exactly 10 connected episodes, consistent characters, scripts, cinematic scene prompts, and a complete series finale.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#10111a",
+  "theme_color": "#10111a",
+  "categories": ["entertainment", "video", "productivity"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
