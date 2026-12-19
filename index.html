@@ -8,6 +8,17 @@
 <meta name="theme-color" content="#10111a"><title>AI Movie Studio — 10 Episode Series</title>
 <link rel="stylesheet" href="/style.css">
 </head>
+ 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("Service Worker registered"))
+      .catch((error) => console.error("Service Worker error:", error));
+  });
+}
+</script>
+
 <body>
 <header class="top"><div class="brand"><span class="mark">▶</span><div><b>AI MOVIE STUDIO</b><small>CREATE A COMPLETE 10-EPISODE SERIES</small></div></div><span class="pill">10 EPISODES · FINAL ENDING</span></header>
 <main>
